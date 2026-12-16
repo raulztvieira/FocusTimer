@@ -1,4 +1,4 @@
-# ⏱️ FocusTimer
+# FocusTimer
 
 Temporizador de foco estilo Pomodoro feito com HTML, CSS e JavaScript puro.
 
@@ -8,16 +8,16 @@ O projeto foi desenvolvido como estudo de frontend em 2023, com foco em manipula
 
 ## ✨ Funcionalidades
 
-- ⏲️ Temporizador configurado inicialmente para 25 minutos
-- ▶️ Iniciar e pausar a contagem
-- ✏️ Ajustar os minutos diretamente no mostrador, até o limite de 60
-- 🔄 Reiniciar para o tempo configurado
-- 🔊 Som ao interagir com os controles
-- 🔔 Som de aviso ao terminar a contagem
-- 🎵 Música de fundo em loop, com opção de ligar e desligar
-- 🌙 Tema escuro e tema claro
-- ♿ Textos de apoio para leitores de tela nos botões
-- 📱 Layout responsivo e centralizado
+- Temporizador configurado inicialmente para 25 minutos
+- Iniciar e pausar a contagem
+- Ajustar os minutos diretamente no mostrador, até o limite de 60
+- Reiniciar para o tempo configurado
+- Som ao interagir com os controles
+- Som de aviso ao terminar a contagem
+- Música de fundo em loop, com opção de ligar e desligar
+- Tema escuro e tema claro
+- Textos de apoio para leitores de tela nos botões
+- Layout responsivo e centralizado
 
 ## 🛠️ Tecnologias
 
